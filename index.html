@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en-GB">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saiteja Pariseneni — Data Analyst</title>
+<meta name="description" content="UK data analyst Saiteja Pariseneni shares work in NHS performance, environmental reporting and business intelligence using SQL, Excel, Python and Power BI.">
+<style>
+*{box-sizing:border-box}
+:root{--ink:#12172b;--blue:#394aea;--line:#dfe2ec;--muted:#49536b;scroll-behavior:smooth}
+body{margin:0;font:1rem/1.58 Arial,sans-serif;color:var(--ink);background:#fcfcff}
+a{color:inherit;text-decoration:none}a:hover,nav a.active{color:var(--blue)}
+.wrap{width:min(86%,1190px);margin:auto}
+header,.row,nav,.links,.logo,.status,.btn,.foot{display:flex;align-items:center}
+header,.row,.foot{justify-content:space-between}
+header{height:88px;border-bottom:1px solid var(--line)}
+.logo{font-weight:800;font-size:1.65rem;letter-spacing:-.08em;gap:11px}
+.mark{display:flex;align-items:end;gap:4px;transform:skew(-13deg)}
+.mark i{width:7px;background:var(--blue);height:15px;border-radius:2px}.mark i:nth-child(2){height:27px}.mark i:last-child{height:21px}
+nav{gap:38px;font-weight:500;font-size:.96rem}
+.btn{display:inline-flex;justify-content:center;gap:10px;padding:13px 23px;border-radius:9px;background:var(--blue);color:white;font-weight:600;font-size:.95rem;transition:.2s}
+.btn:hover{background:#2432bb;color:white;transform:translateY(-2px)}
+nav .btn{padding:9px 19px;background:transparent;color:var(--ink);border:1px solid #bfc4d6}
+.hero{position:relative;isolation:isolate;padding:clamp(65px,6vw,90px) 0 85px}
+main{overflow:hidden}
+canvas{position:absolute;width:66%;height:92%;top:4%;right:-11%;z-index:-1}
+.status{gap:11px;color:#374358;font-size:.92rem}
+.status:before{content:'';width:9px;height:9px;border-radius:50%;background:#169866;box-shadow:0 0 0 5px #e0f5ed;margin-left:4px}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(4rem,7.05vw,6.35rem);letter-spacing:-.07em;line-height:.98;margin:26px 0 18px}
+.role{font-size:clamp(1.8rem,3vw,2.65rem);letter-spacing:-.045em;font-weight:600;color:var(--blue);line-height:1.2}
+.intro{max-width:465px;width:46%;font-size:1.14rem;color:var(--muted);margin:19px 0 30px}
+.links{gap:20px}.links .btn{margin-right:6px}.links svg{width:24px;height:24px;display:block}
+section:not(.hero){border-top:1px solid var(--line);padding:58px 0 78px}
+h2{font-size:clamp(2.1rem,3.4vw,3rem);line-height:1.1;letter-spacing:-.055em}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:34px}
+article{min-width:0;display:flex;flex-direction:column}
+.visual{aspect-ratio:1.75;border-radius:15px;overflow:hidden;position:relative;background:var(--bg);color:var(--art)}
+.visual svg{width:100%;height:100%}
+.visual b{position:absolute;top:18px;left:20px;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase}
+h3{font-size:1.45rem;letter-spacing:-.038em;line-height:1.2;margin:23px 0 12px}
+article p,.bio p,footer p{color:var(--muted);margin-bottom:18px}
+small{font-size:.9rem;color:#515973;margin:auto 0 14px}
+.under{align-self:flex-start;font-weight:bold;border-bottom:1px solid;color:var(--blue)}
+.under:hover{color:#141c87}
+.bio{display:grid;grid-template-columns:1fr 1.7fr;gap:36px}
+.bio p{font-size:1.12rem}
+.bio strong{color:var(--ink)}
+footer{background:#12172b;color:white;padding:70px 0 35px}
+footer p{color:#d6daef;margin:16px 0 24px}
+footer .under{color:white;font-size:clamp(1.1rem,3vw,1.8rem)}
+.foot{margin-top:60px;border-top:1px solid #3e4253;padding-top:24px;font-size:.9rem}
+footer a:hover,footer .under:hover{color:#bdc4ff}
+@media(max-width:820px){.grid{gap:32px;grid-template-columns:1fr 1fr}.wrap{width:89%}nav{gap:20px}.intro{width:56%}canvas{right:-17%}.hero{padding:56px 0}.bio{grid-template-columns:1fr}}
+@media(max-width:620px){header{height:72px}nav{gap:16px;font-size:.89rem}nav .btn{padding:6px 10px;font-size:.86rem}.logo{font-size:1.35rem;gap:7px}.mark i{width:5px}.mark{gap:3px}h1{font-size:clamp(3rem,14vw,5rem);margin:23px 0 12px}.hero{padding:46px 0 0}.intro{width:100%;font-size:1.04rem;margin:14px 0 23px}canvas{display:block;position:relative;right:12%;width:124%;height:65vw;margin:7px 0 10px}.grid{grid-template-columns:1fr;gap:45px}section:not(.hero){padding:40px 0}.foot{gap:14px;flex-wrap:wrap}.bio{gap:22px}.bio p{font-size:1rem}.row .under{font-size:.86rem}.row h2{font-size:1.88rem}}
+@media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}}
+article{min-width:0}.zoom{display:grid;background:#f2f5fc;border:1px solid #ccd2e3;position:relative;cursor:zoom-in}.zoom img{width:100%;height:100%;object-fit:contain}.zoom span{position:absolute;bottom:6px;right:6px;background:#12172b;color:white;border-radius:6px;padding:4px 10px;font-size:.85rem}.zoom:hover span,.zoom:focus span{background:#394aea}dialog{border:0;padding:12px;max-width:96vw;max-height:96dvh;border-radius:12px;color:var(--ink)}dialog::backdrop{background:#0a102add}dialog img{display:block;max-width:100%;max-height:77dvh;object-fit:contain;margin:auto}dialog .row{gap:1rem;padding-bottom:10px}dialog button{cursor:pointer;font:inherit;padding:5px 12px;border-radius:6px;background:#12172b;color:white;border:none}
+</style>
+<header class="wrap" id="top">
+<a href="#top" class="logo" aria-label="Saiteja Pariseneni home"><span class="mark"><i></i><i></i><i></i></span>SP</a>
+<nav><a href="#projects">Projects</a><a href="#about">About</a><a class="btn" href="#contact">Contact</a></nav>
+</header>
+<main><div class="wrap">
+<section class="hero">
+<div class="status">Open to work in the UK</div>
+<h1>Saiteja<br>Pariseneni</h1>
+<div class="role">Data Analyst</div>
+<p class="intro">I use SQL, Python, Excel and Power BI to analyse healthcare performance, environmental trends and sales data.</p>
+<div class="links"><a class="btn" href="#projects">View projects</a>
+<a aria-label="LinkedIn profile" href="https://www.linkedin.com/in/pariseneni-saiteja-4542ab244/"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M21 1H3a2 2 0 0 0-2 2v18a2 2 0 0 0 2 2h18a2 2 0 0 0 2-2V3a2 2 0 0 0-2-2ZM7.6 20H4.3V9.4h3.3ZM6 8a1.93 1.93 0 1 1 0-3.86A1.93 1.93 0 1 1 6 8Zm14 12h-3.3v-5.2c0-1.24 0-2.84-1.73-2.84-1.74 0-2 1.35-2 2.75V20H9.7V9.4h3.15v1.45h.05a3.48 3.48 0 0 1 3.12-1.72c3.34 0 3.98 2.2 3.98 5.06Z"/></svg></a>
+<a aria-label="GitHub profile" href="https://github.com/PariseneniSaiTeja"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .6a11.7 11.7 0 0 0-3.7 22.8c.6.1.8-.26.8-.57V20.6c-3.3.7-4-1.4-4-1.4-.54-1.38-1.32-1.74-1.32-1.74-1.07-.74.08-.72.08-.72 1.19.08 1.82 1.21 1.82 1.21 1.05 1.8 2.76 1.28 3.43.98.1-.76.41-1.28.75-1.57-2.62-.3-5.38-1.31-5.38-5.83 0-1.29.46-2.34 1.21-3.17-.12-.29-.52-1.49.12-3.11 0 0 .99-.32 3.24 1.21a11 11 0 0 1 5.9 0c2.25-1.53 3.24-1.21 3.24-1.21.64 1.62.24 2.82.12 3.11.75.83 1.21 1.88 1.21 3.17 0 4.53-2.76 5.53-5.39 5.82.42.37.8 1.09.8 2.19v3.27c0 .31.21.68.82.57A11.7 11.7 0 0 0 12 .6Z"/></svg></a></div>
+<canvas aria-hidden="true"></canvas>
+</section>
+<section id="projects"><div class="row"><h2>Selected projects</h2></div>
+<div class="grid">
+<article><a class="visual zoom" href="nhs.png" aria-label="Enlarge NHS A&amp;E performance dashboard"><img src="nhs.png" alt="NHS A&amp;E performance Power BI overview"><span>View dashboard</span></a>
+<h3>NHS A&amp;E performance</h3><p>Only 6 of 120 major trusts met the 82% four-hour target. I reconciled 31 months of NHS England figures and traced one doubled monthly total to a mislabelled row.</p><small>MySQL · Excel · Power BI · DAX</small><a class="under" href="https://github.com/PariseneniSaiTeja/nhs-ae-performance">Explore on GitHub</a></article>
+<article><a class="visual zoom" href="overflow.png" aria-label="Enlarge England storm overflow spills dashboard"><img src="overflow.png" alt="England storm overflow spills Power BI overview"><span>View dashboard</span></a>
+<h3>England’s storm overflows</h3><p>The worst 10% of overflows accounted for 64.5% of spill hours in 2025. I cleaned 84,461 records and flagged nine sites with recurring spills in a briefing for directors.</p><small>Python · MySQL · Power BI · DAX</small><a class="under" href="https://github.com/PariseneniSaiTeja/storm-overflow-analysis">Explore on GitHub</a></article>
+<article><div class="visual" style="--bg:#f0e7ff;--art:#7136ca"><b>Business intelligence</b><svg viewBox="0 0 360 206" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round"><path d="M103 59h138q16 0 16 16v63q0 16-16 16h-80l-34 26v-26h-24q-16 0-16-16V75q0-16 16-16Z" fill="#fff" /><path d="M120 86l23 19-23 19m38 0h42M249 22Q253 56 286 60Q253 65 249 98Q244 65 211 60Q244 56 249 22" fill="#c6a8ff"/></g></svg></div>
+<h3>AI-powered BI assistant</h3><p>How can someone query a dataset without writing SQL? I built a web app that turns plain-English questions into SQL and includes data quality checks.</p><small>Python · SQL · LangChain · Streamlit</small><a class="under" href="https://parisenenisaiteja-ai-bi-assistant-app-aeie82.streamlit.app/">Try the live app</a></article>
+</div></section>
+<section class="bio" id="about"><h2>About me</h2><div>
+<p>I’m based in Guildford and hold an <strong>MSc in Data Science with Merit</strong> from the University of Surrey. I’m interested in the decisions people make once they’ve seen the numbers.</p>
+<p>At Hillside, the university food court, I noticed we often had fries left over after the rush. I used sales data to identify our busiest periods and suggested cooking larger batches at peak times and smaller ones afterwards.</p>
+<p>I also reconcile deliveries against records for over 200 stock items and investigate discrepancies. That habit of checking the figures carries through to my dashboards and reports.</p>
+<a class="under" href="Saiteja-Pariseneni-CV.pdf" download>Download my CV (PDF)</a></div></section>
+</div></main>
+<footer id="contact"><div class="wrap"><h2>Get in touch</h2><p>I’m open to data analyst and business intelligence roles across the UK.</p>
+<a class="under" href="mailto:saitejast2001@gmail.com">saitejast2001@gmail.com</a>
+<div class="foot"><span>© Saiteja Pariseneni</span><a href="#top">Back to top</a></div></div></footer>
+<dialog aria-labelledby="dashboard-title"><div class="row"><strong id="dashboard-title"></strong><form method="dialog"><button>Close</button></form></div><a target="_blank" rel="noopener" title="Open full-size image"><img alt=""></a></dialog>
+<script src="art.js"></script>
+</html>
