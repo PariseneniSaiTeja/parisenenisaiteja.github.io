@@ -4,6 +4,7 @@ document.querySelectorAll('.zoom').forEach(link=>link.addEventListener('click',e
  e.preventDefault()
  modal.querySelector('strong').textContent=modal.querySelector('img').alt=link.querySelector('img').alt
  modal.querySelector('a').href=modal.querySelector('img').src=link.href
+ modal.querySelector('#overview').hidden=!link.href.endsWith('/overflow-map.png')
  modal.showModal()
 }))
 modal.addEventListener('click',e=>{if(e.target===modal)modal.close()})
